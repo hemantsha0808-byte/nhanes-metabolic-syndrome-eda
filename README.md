@@ -18,6 +18,17 @@ An end-to-end, modular clinical data science pipeline analyzing demographic, soc
 * **Primary Correlates:** Age ($p < 0.0001$), BMI ($p < 0.0001$), race/ethnicity ($p < 0.0001$), physical activity guideline adherence ($\ge 150\text{ min/wk}$, $p < 0.0001$), smoking status ($p < 0.0001$), alcohol consumption ($p = 0.00001$), and socioeconomic status (`INDFMPIR`, $p = 0.00189$) all demonstrated statistically significant associations.
 * **Methodological Note:** Results represent unweighted fasting subsample estimates; applying NHANES Mobile Examination Center / fasting subsample weights (`WTSAF2YR`) is required for nationally representative population inference.
 
+## Visual Highlights
+
+### NCEP ATP III Component Burden by Sex
+![ATP III Components by Sex](reports/figures/01_atp_components_by_sex.png)
+
+### Demographic & Behavioral Risk Gradients
+![Risk Gradients Grid](reports/figures/02_risk_gradients_grid.png)
+
+### Continuous Biomarker & Lifestyle Distributions
+![Continuous Distributions](reports/figures/03_continuous_distributions.png)
+
 ## Data Source
 Raw and processed data files are excluded from version control via `.gitignore`. To reproduce the pipeline from scratch, download the following 10 SAS Transport (`.XPT`) files from the **CDC NHANES 2017–2018** survey cycle (`[https://wwwn.cdc.gov/nchs/nhanes/continuousnhanes/default.aspx?BeginYear=2017](https://wwwn.cdc.gov/nchs/nhanes/continuousnhanes/default.aspx?BeginYear=2017)`) and place them inside `data/raw/`:
 - **Demographics:** `DEMO_J.XPT`
